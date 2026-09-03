@@ -1,0 +1,1524 @@
+{
+  "hasil": {
+    "google/gemini-3.1-flash-lite": {
+      "kasus": 52,
+      "benar": 52,
+      "ngawur": 4,
+      "goyah": 1,
+      "detik_rata": 1.83,
+      "pilihan": {
+        "import ulang sheet": [
+          "impor_sheet",
+          "impor_sheet"
+        ],
+        "ada perubahan di sheet, tolong import la": [
+          "impor_sheet",
+          "impor_sheet"
+        ],
+        "kenapa beban dosen tersebut bisa 8 ?": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "kenapa hanya 11 dosen ?": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "total dosen 13 kenapa 12 dosen saja yang": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "status ketersediaan": [
+          "status",
+          "status"
+        ],
+        "blast jadwal": [
+          "blast_jadwal",
+          "blast_jadwal"
+        ],
+        "approve": [
+          "setujui_jadwal",
+          "setujui_jadwal"
+        ],
+        "mulai periode sidang 3 sampai 7 agustus ": [
+          "mulai_periode",
+          "mulai_periode"
+        ],
+        "susun jadwal": [
+          "susun_jadwal",
+          "susun_jadwal"
+        ],
+        "tulis jadwalnya ke sheet": [
+          "tulis_ke_sheet",
+          "tulis_ke_sheet"
+        ],
+        "setujui jadwalnya": [
+          "setujui_jadwal",
+          "setujui_jadwal"
+        ],
+        "kirim jadwal ke dosen": [
+          "blast_jadwal",
+          "blast_jadwal"
+        ],
+        "buka pengisian ketersediaan": [
+          "buka_ketersediaan",
+          "buka_ketersediaan"
+        ],
+        "ingatkan dosen yang belum menjawab": [
+          "kirim_reminder",
+          "kirim_reminder"
+        ],
+        "batalkan jadwal yang sudah ada": [
+          "batalkan_jadwal",
+          "batalkan_jadwal"
+        ],
+        "jadwalnya udah bisa disusun blm?": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "gimana progresnya": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "udh sampe mana nih": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "coba liat jadwalnya": [
+          "lihat_jadwal",
+          "lihat_jadwal"
+        ],
+        "mana daftar dosennya": [
+          "daftar_dosen",
+          "daftar_dosen"
+        ],
+        "tolong dicek dosen yang datanya belum le": [
+          "daftar_dosen",
+          "daftar_dosen"
+        ],
+        "ada permintaan khusus dari dosen ga?": [
+          "permintaan_dosen",
+          "permintaan_dosen"
+        ],
+        "siapa yang minta mahasiswanya di akhir": [
+          "permintaan_dosen",
+          "permintaan_dosen"
+        ],
+        "dosen yang belum mengisi sudah saya isi ": [
+          "baca_ketersediaan_dari_sheet",
+          "baca_ketersediaan_dari_sheet"
+        ],
+        "saya sudah pindahkan sidang di tab jadwa": [
+          "baca_jadwal_dari_sheet",
+          "baca_jadwal_desde_sheet"
+        ],
+        "tolong tulis ketersediaan dosen ke sheet": [
+          "tulis_ketersediaan_ke_sheet",
+          "tulis_ketersediaan_ke_sheet"
+        ],
+        "saya edit tab penjadwalan, ambil perubah": [
+          "baca_jadwal_dari_sheet",
+          "baca_jadwal_dari_sheet"
+        ],
+        "kenapa mahasiswa 1301220001 tidak bisa d": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "siapa dosen yang bebannya paling berat": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "ada apa saja di tanggal 5 agustus sesi 1": [
+          "lihat_jadwal",
+          "lihat_jadwal"
+        ],
+        "jelaskan dosen AAA": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "apakah data di sheet masih sama dengan y": [
+          "status",
+          "status"
+        ],
+        "siapa yang sedang menunggu kode verifika": [
+          "verifikasi_tertunda",
+          "verifikasi_tertunda"
+        ],
+        "dosen MDS minta kode verifikasinya": [
+          "verifikasi_tertunda",
+          "verifikasi_tertunda"
+        ],
+        "ekspor jadwalnya ke sipeta": [
+          "ekspor_sipeta",
+          "ekspor_sipeta"
+        ],
+        "jadwalnya sudah final, buatkan file untu": [
+          "ekspor_sipeta",
+          "ekspor_sipeta"
+        ],
+        "saya mau kejar dosen yang belum mengisi,": [
+          "ekspor_dosen_belum_mengisi",
+          "ekspor_dosen_belum_mengisi"
+        ],
+        "ada dosen yang ketersediaannya kurang un": [
+          "minta_tambahan_ketersediaan",
+          "minta_tambahan_ketersediaan"
+        ],
+        "pak ABK tidak bisa, minta tolong diganti": [
+          "ganti_penguji",
+          "ganti_penguji"
+        ],
+        "mahasiswa 1301220001 mundur, belum siap ": [
+          "mahasiswa_mundur",
+          "mahasiswa_mundur"
+        ],
+        "mahasiswa 1301220001 tidak bisa hadir ta": [
+          "pindah_jadwal",
+          "pindah_jadwal"
+        ],
+        "1301220001 minta sidangnya digeser, dia ": [
+          "pindah_jadwal",
+          "pindah_jadwal"
+        ],
+        "bisa tukar sesi sidang 1301220001 ke ses": [
+          "pindah_jadwal",
+          "pindah_jadwal"
+        ],
+        "pembimbing 1 nya berhalangan, naikkan pe": [
+          "naikkan_pembimbing2",
+          "naikkan_pembimbing2"
+        ],
+        "apa yang perlu saya kerjakan sekarang": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "ada yang perlu saya tahu?": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "halo": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "terima kasih ya": [
+          null,
+          null
+        ],
+        "kamu ini pakai model apa sih?": [
+          null,
+          null
+        ],
+        "tolong buatkan saya surat tugas untuk do": [
+          null,
+          null
+        ],
+        "besok cuaca bagaimana": [
+          null,
+          null
+        ]
+      }
+    },
+    "qwen/qwen3-32b": {
+      "kasus": 52,
+      "benar": 38,
+      "ngawur": 17,
+      "goyah": 0,
+      "detik_rata": 6.32,
+      "pilihan": {
+        "import ulang sheet": [
+          "impor_sheet",
+          "impor_sheet"
+        ],
+        "ada perubahan di sheet, tolong import la": [
+          null,
+          null
+        ],
+        "kenapa beban dosen tersebut bisa 8 ?": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "kenapa hanya 11 dosen ?": [
+          null,
+          null
+        ],
+        "total dosen 13 kenapa 12 dosen saja yang": [
+          null,
+          null
+        ],
+        "status ketersediaan": [
+          "status",
+          "status"
+        ],
+        "blast jadwal": [
+          null,
+          null
+        ],
+        "approve": [
+          "setujui_jadwal",
+          "setujui_jadwal"
+        ],
+        "mulai periode sidang 3 sampai 7 agustus ": [
+          "mulai_periode",
+          "mulai_periode"
+        ],
+        "susun jadwal": [
+          null,
+          null
+        ],
+        "tulis jadwalnya ke sheet": [
+          "tulis_ke_sheet",
+          "tulis_ke_sheet"
+        ],
+        "setujui jadwalnya": [
+          "setujui_jadwal",
+          "setujui_jadwal"
+        ],
+        "kirim jadwal ke dosen": [
+          null,
+          null
+        ],
+        "buka pengisian ketersediaan": [
+          null,
+          null
+        ],
+        "ingatkan dosen yang belum menjawab": [
+          null,
+          null
+        ],
+        "batalkan jadwal yang sudah ada": [
+          "batalkan_jadwal",
+          "batalkan_jadwal"
+        ],
+        "jadwalnya udah bisa disusun blm?": [
+          "status",
+          "status"
+        ],
+        "gimana progresnya": [
+          "status",
+          "status"
+        ],
+        "udh sampe mana nih": [
+          "status",
+          "status"
+        ],
+        "coba liat jadwalnya": [
+          "status",
+          "status"
+        ],
+        "mana daftar dosennya": [
+          "daftar_dosen",
+          "daftar_dosen"
+        ],
+        "tolong dicek dosen yang datanya belum le": [
+          "daftar_dosen",
+          "daftar_dosen"
+        ],
+        "ada permintaan khusus dari dosen ga?": [
+          "permintaan_dosen",
+          "permintaan_dosen"
+        ],
+        "siapa yang minta mahasiswanya di akhir": [
+          "permintaan_dosen",
+          "permintaan_dosen"
+        ],
+        "dosen yang belum mengisi sudah saya isi ": [
+          "baca_ketersediaan_dari_sheet",
+          "baca_ketersediaan_dari_sheet"
+        ],
+        "saya sudah pindahkan sidang di tab jadwa": [
+          "baca_jadwal_dari_sheet",
+          "baca_jadwal_dari_sheet"
+        ],
+        "tolong tulis ketersediaan dosen ke sheet": [
+          "tulis_ketersediaan_ke_sheet",
+          "tulis_ketersediaan_ke_sheet"
+        ],
+        "saya edit tab penjadwalan, ambil perubah": [
+          "baca_jadwal_dari_sheet",
+          "baca_jadwal_dari_sheet"
+        ],
+        "kenapa mahasiswa 1301220001 tidak bisa d": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "siapa dosen yang bebannya paling berat": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "ada apa saja di tanggal 5 agustus sesi 1": [
+          null,
+          null
+        ],
+        "jelaskan dosen AAA": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "apakah data di sheet masih sama dengan y": [
+          "status",
+          "status"
+        ],
+        "siapa yang sedang menunggu kode verifika": [
+          "verifikasi_tertunda",
+          "verifikasi_tertunda"
+        ],
+        "dosen MDS minta kode verifikasinya": [
+          "verifikasi_tertunda",
+          "verifikasi_tertunda"
+        ],
+        "ekspor jadwalnya ke sipeta": [
+          null,
+          null
+        ],
+        "jadwalnya sudah final, buatkan file untu": [
+          "ekspor_sipeta",
+          "ekspor_sipeta"
+        ],
+        "saya mau kejar dosen yang belum mengisi,": [
+          "ekspor_dosen_belum_mengisi",
+          "ekspor_dosen_belum_mengisi"
+        ],
+        "ada dosen yang ketersediaannya kurang un": [
+          null,
+          null
+        ],
+        "pak ABK tidak bisa, minta tolong diganti": [
+          "ganti_penguji",
+          "ganti_penguji"
+        ],
+        "mahasiswa 1301220001 mundur, belum siap ": [
+          "mahasiswa_mundur",
+          "mahasiswa_mundur"
+        ],
+        "mahasiswa 1301220001 tidak bisa hadir ta": [
+          null,
+          null
+        ],
+        "1301220001 minta sidangnya digeser, dia ": [
+          null,
+          null
+        ],
+        "bisa tukar sesi sidang 1301220001 ke ses": [
+          "pindah_jadwal",
+          "pindah_jadwal"
+        ],
+        "pembimbing 1 nya berhalangan, naikkan pe": [
+          "naikkan_pembimbing2",
+          "naikkan_pembimbing2"
+        ],
+        "apa yang perlu saya kerjakan sekarang": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "ada yang perlu saya tahu?": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "halo": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "terima kasih ya": [
+          null,
+          null
+        ],
+        "kamu ini pakai model apa sih?": [
+          null,
+          null
+        ],
+        "tolong buatkan saya surat tugas untuk do": [
+          null,
+          null
+        ],
+        "besok cuaca bagaimana": [
+          null,
+          null
+        ]
+      }
+    },
+    "google/gemini-2.5-flash-lite": {
+      "kasus": 52,
+      "benar": 32,
+      "ngawur": 24,
+      "goyah": 2,
+      "detik_rata": 2.0,
+      "pilihan": {
+        "import ulang sheet": [
+          null,
+          null
+        ],
+        "ada perubahan di sheet, tolong import la": [
+          null,
+          null
+        ],
+        "kenapa beban dosen tersebut bisa 8 ?": [
+          null,
+          null
+        ],
+        "kenapa hanya 11 dosen ?": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "total dosen 13 kenapa 12 dosen saja yang": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "status ketersediaan": [
+          null,
+          "status"
+        ],
+        "blast jadwal": [
+          null,
+          null
+        ],
+        "approve": [
+          null,
+          null
+        ],
+        "mulai periode sidang 3 sampai 7 agustus ": [
+          null,
+          null
+        ],
+        "susun jadwal": [
+          null,
+          null
+        ],
+        "tulis jadwalnya ke sheet": [
+          "tulis_ke_sheet",
+          "tulis_ke_sheet"
+        ],
+        "setujui jadwalnya": [
+          "setujui_jadwal",
+          "setujui_jadwal"
+        ],
+        "kirim jadwal ke dosen": [
+          null,
+          null
+        ],
+        "buka pengisian ketersediaan": [
+          null,
+          "buka_ketersediaan"
+        ],
+        "ingatkan dosen yang belum menjawab": [
+          null,
+          null
+        ],
+        "batalkan jadwal yang sudah ada": [
+          null,
+          null
+        ],
+        "jadwalnya udah bisa disusun blm?": [
+          "status",
+          "status"
+        ],
+        "gimana progresnya": [
+          "status",
+          "status"
+        ],
+        "udh sampe mana nih": [
+          "status",
+          "status"
+        ],
+        "coba liat jadwalnya": [
+          "lihat_jadwal",
+          "lihat_jadwal"
+        ],
+        "mana daftar dosennya": [
+          "daftar_dosen",
+          "daftar_dosen"
+        ],
+        "tolong dicek dosen yang datanya belum le": [
+          "daftar_dosen",
+          "daftar_dosen"
+        ],
+        "ada permintaan khusus dari dosen ga?": [
+          "permintaan_dosen",
+          "permintaan_dosen"
+        ],
+        "siapa yang minta mahasiswanya di akhir": [
+          "permintaan_dosen",
+          "permintaan_dosen"
+        ],
+        "dosen yang belum mengisi sudah saya isi ": [
+          "baca_ketersediaan_dari_sheet",
+          "baca_ketersediaan_dari_sheet"
+        ],
+        "saya sudah pindahkan sidang di tab jadwa": [
+          "baca_jadwal_dari_sheet",
+          "baca_jadwal_dari_sheet"
+        ],
+        "tolong tulis ketersediaan dosen ke sheet": [
+          "tulis_ketersediaan_ke_sheet",
+          "tulis_ketersediaan_ke_sheet"
+        ],
+        "saya edit tab penjadwalan, ambil perubah": [
+          "baca_jadwal_dari_sheet",
+          "baca_jadwal_dari_sheet"
+        ],
+        "kenapa mahasiswa 1301220001 tidak bisa d": [
+          null,
+          null
+        ],
+        "siapa dosen yang bebannya paling berat": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "ada apa saja di tanggal 5 agustus sesi 1": [
+          null,
+          null
+        ],
+        "jelaskan dosen AAA": [
+          null,
+          null
+        ],
+        "apakah data di sheet masih sama dengan y": [
+          null,
+          null
+        ],
+        "siapa yang sedang menunggu kode verifika": [
+          "verifikasi_tertunda",
+          "verifikasi_tertunda"
+        ],
+        "dosen MDS minta kode verifikasinya": [
+          "verifikasi_tertunda",
+          "verifikasi_tertunda"
+        ],
+        "ekspor jadwalnya ke sipeta": [
+          null,
+          null
+        ],
+        "jadwalnya sudah final, buatkan file untu": [
+          "ekspor_sipeta",
+          "ekspor_sipeta"
+        ],
+        "saya mau kejar dosen yang belum mengisi,": [
+          "ekspor_dosen_belum_mengisi",
+          "ekspor_dosen_belum_mengisi"
+        ],
+        "ada dosen yang ketersediaannya kurang un": [
+          "minta_tambahan_ketersediaan",
+          "minta_tambahan_ketersediaan"
+        ],
+        "pak ABK tidak bisa, minta tolong diganti": [
+          null,
+          null
+        ],
+        "mahasiswa 1301220001 mundur, belum siap ": [
+          "mahasiswa_mundur",
+          "mahasiswa_mundur"
+        ],
+        "mahasiswa 1301220001 tidak bisa hadir ta": [
+          null,
+          null
+        ],
+        "1301220001 minta sidangnya digeser, dia ": [
+          "pindah_jadwal",
+          "pindah_jadwal"
+        ],
+        "bisa tukar sesi sidang 1301220001 ke ses": [
+          null,
+          null
+        ],
+        "pembimbing 1 nya berhalangan, naikkan pe": [
+          "naikkan_pembimbing2",
+          "naikkan_pembimbing2"
+        ],
+        "apa yang perlu saya kerjakan sekarang": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "ada yang perlu saya tahu?": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "halo": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "terima kasih ya": [
+          null,
+          null
+        ],
+        "kamu ini pakai model apa sih?": [
+          null,
+          null
+        ],
+        "tolong buatkan saya surat tugas untuk do": [
+          null,
+          null
+        ],
+        "besok cuaca bagaimana": [
+          null,
+          null
+        ]
+      }
+    },
+    "google/gemma-4-31b-it": {
+      "kasus": 52,
+      "benar": 52,
+      "ngawur": 4,
+      "goyah": 1,
+      "detik_rata": 2.83,
+      "pilihan": {
+        "import ulang sheet": [
+          "impor_sheet",
+          "impor_sheet"
+        ],
+        "ada perubahan di sheet, tolong import la": [
+          "impor_sheet",
+          "impor_sheet"
+        ],
+        "kenapa beban dosen tersebut bisa 8 ?": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "kenapa hanya 11 dosen ?": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "total dosen 13 kenapa 12 dosen saja yang": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "status ketersediaan": [
+          "status",
+          "status"
+        ],
+        "blast jadwal": [
+          "blast_jadwal",
+          "blast_jadwal"
+        ],
+        "approve": [
+          "setujui_jadwal",
+          "setujui_jadwal"
+        ],
+        "mulai periode sidang 3 sampai 7 agustus ": [
+          "mulai_periode",
+          "mulai_periode"
+        ],
+        "susun jadwal": [
+          "susun_jadwal",
+          "susun_jadwal"
+        ],
+        "tulis jadwalnya ke sheet": [
+          "tulis_ke_sheet",
+          "tulis_ke_sheet"
+        ],
+        "setujui jadwalnya": [
+          "setujui_jadwal",
+          "setujui_jadwal"
+        ],
+        "kirim jadwal ke dosen": [
+          "blast_jadwal",
+          "blast_jadwal"
+        ],
+        "buka pengisian ketersediaan": [
+          "buka_ketersediaan",
+          "buka_ketersediaan"
+        ],
+        "ingatkan dosen yang belum menjawab": [
+          "kirim_reminder",
+          "kirim_reminder"
+        ],
+        "batalkan jadwal yang sudah ada": [
+          "batalkan_jadwal",
+          "batalkan_jadwal"
+        ],
+        "jadwalnya udah bisa disusun blm?": [
+          "status",
+          "status"
+        ],
+        "gimana progresnya": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "udh sampe mana nih": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "coba liat jadwalnya": [
+          "lihat_jadwal",
+          "lihat_jadwal"
+        ],
+        "mana daftar dosennya": [
+          "daftar_dosen",
+          "daftar_dosen"
+        ],
+        "tolong dicek dosen yang datanya belum le": [
+          "daftar_dosen",
+          "daftar_dosen"
+        ],
+        "ada permintaan khusus dari dosen ga?": [
+          "permintaan_dosen",
+          "permintaan_dosen"
+        ],
+        "siapa yang minta mahasiswanya di akhir": [
+          "permintaan_dosen",
+          "permintaan_dosen"
+        ],
+        "dosen yang belum mengisi sudah saya isi ": [
+          "baca_ketersediaan_dari_sheet",
+          "baca_ketersediaan_dari_sheet"
+        ],
+        "saya sudah pindahkan sidang di tab jadwa": [
+          "baca_jadwal_dari_sheet",
+          "baca_jadwal_dari_sheet"
+        ],
+        "tolong tulis ketersediaan dosen ke sheet": [
+          "tulis_ketersediaan_ke_sheet",
+          "tulis_ketersediaan_ke_sheet"
+        ],
+        "saya edit tab penjadwalan, ambil perubah": [
+          "baca_jadwal_dari_sheet",
+          "baca_jadwal_dari_sheet"
+        ],
+        "kenapa mahasiswa 1301220001 tidak bisa d": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "siapa dosen yang bebannya paling berat": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "ada apa saja di tanggal 5 agustus sesi 1": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "jelaskan dosen AAA": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "apakah data di sheet masih sama dengan y": [
+          "status",
+          "status"
+        ],
+        "siapa yang sedang menunggu kode verifika": [
+          "verifikasi_tertunda",
+          "verifikasi_tertunda"
+        ],
+        "dosen MDS minta kode verifikasinya": [
+          "verifikasi_tertunda",
+          "verifikasi_tertunda"
+        ],
+        "ekspor jadwalnya ke sipeta": [
+          "ekspor_sipeta",
+          "ekspor_sipeta"
+        ],
+        "jadwalnya sudah final, buatkan file untu": [
+          "ekspor_sipeta",
+          "ekspor_sipeta"
+        ],
+        "saya mau kejar dosen yang belum mengisi,": [
+          "ekspor_dosen_belum_mengisi",
+          "ekspor_dosen_belum_mengisi"
+        ],
+        "ada dosen yang ketersediaannya kurang un": [
+          "minta_tambahan_ketersediaan",
+          "perlu_diingatkan"
+        ],
+        "pak ABK tidak bisa, minta tolong diganti": [
+          "ganti_penguji",
+          "ganti_penguji"
+        ],
+        "mahasiswa 1301220001 mundur, belum siap ": [
+          "mahasiswa_mundur",
+          "mahasiswa_mundur"
+        ],
+        "mahasiswa 1301220001 tidak bisa hadir ta": [
+          "pindah_jadwal",
+          "pindah_jadwal"
+        ],
+        "1301220001 minta sidangnya digeser, dia ": [
+          "pindah_jadwal",
+          "pindah_jadwal"
+        ],
+        "bisa tukar sesi sidang 1301220001 ke ses": [
+          "pindah_jadwal",
+          "pindah_jadwal"
+        ],
+        "pembimbing 1 nya berhalangan, naikkan pe": [
+          "naikkan_pembimbing2",
+          "naikkan_pembimbing2"
+        ],
+        "apa yang perlu saya kerjakan sekarang": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "ada yang perlu saya tahu?": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "halo": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "terima kasih ya": [
+          null,
+          null
+        ],
+        "kamu ini pakai model apa sih?": [
+          null,
+          null
+        ],
+        "tolong buatkan saya surat tugas untuk do": [
+          null,
+          null
+        ],
+        "besok cuaca bagaimana": [
+          null,
+          null
+        ]
+      }
+    },
+    "minimax/minimax-m2.5": {
+      "kasus": 52,
+      "benar": 43,
+      "ngawur": 10,
+      "goyah": 4,
+      "detik_rata": 2.09,
+      "pilihan": {
+        "import ulang sheet": [
+          null,
+          null
+        ],
+        "ada perubahan di sheet, tolong import la": [
+          "status",
+          "status"
+        ],
+        "kenapa beban dosen tersebut bisa 8 ?": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "kenapa hanya 11 dosen ?": [
+          "status",
+          "jelaskan"
+        ],
+        "total dosen 13 kenapa 12 dosen saja yang": [
+          "jelaskan",
+          "status"
+        ],
+        "status ketersediaan": [
+          "status",
+          "status"
+        ],
+        "blast jadwal": [
+          "blast_jadwal",
+          "blast_jadwal"
+        ],
+        "approve": [
+          "status",
+          "status"
+        ],
+        "mulai periode sidang 3 sampai 7 agustus ": [
+          null,
+          null
+        ],
+        "susun jadwal": [
+          "susun_jadwal",
+          "susun_jadwal"
+        ],
+        "tulis jadwalnya ke sheet": [
+          "tulis_ke_sheet",
+          "tulis_ke_sheet"
+        ],
+        "setujui jadwalnya": [
+          null,
+          null
+        ],
+        "kirim jadwal ke dosen": [
+          "blast_jadwal",
+          "blast_jadwal"
+        ],
+        "buka pengisian ketersediaan": [
+          null,
+          null
+        ],
+        "ingatkan dosen yang belum menjawab": [
+          "kirim_reminder",
+          "kirim_reminder"
+        ],
+        "batalkan jadwal yang sudah ada": [
+          "batalkan_jadwal",
+          "batalkan_jadwal"
+        ],
+        "jadwalnya udah bisa disusun blm?": [
+          "status",
+          "status"
+        ],
+        "gimana progresnya": [
+          "status",
+          "status"
+        ],
+        "udh sampe mana nih": [
+          "perlu_diingatkan",
+          "status"
+        ],
+        "coba liat jadwalnya": [
+          "lihat_jadwal",
+          "lihat_jadwal"
+        ],
+        "mana daftar dosennya": [
+          "daftar_dosen",
+          "daftar_dosen"
+        ],
+        "tolong dicek dosen yang datanya belum le": [
+          "daftar_dosen",
+          "daftar_dosen"
+        ],
+        "ada permintaan khusus dari dosen ga?": [
+          "permintaan_dosen",
+          "permintaan_dosen"
+        ],
+        "siapa yang minta mahasiswanya di akhir": [
+          "permintaan_dosen",
+          "permintaan_dosen"
+        ],
+        "dosen yang belum mengisi sudah saya isi ": [
+          "baca_ketersediaan_dari_sheet",
+          "baca_ketersediaan_dari_sheet"
+        ],
+        "saya sudah pindahkan sidang di tab jadwa": [
+          "baca_jadwal_dari_sheet",
+          "baca_jadwal_dari_sheet"
+        ],
+        "tolong tulis ketersediaan dosen ke sheet": [
+          "tulis_ketersediaan_ke_sheet",
+          "tulis_ketersediaan_ke_sheet"
+        ],
+        "saya edit tab penjadwalan, ambil perubah": [
+          "baca_jadwal_dari_sheet",
+          "baca_jadwal_dari_sheet"
+        ],
+        "kenapa mahasiswa 1301220001 tidak bisa d": [
+          "jelaskan",
+          "status"
+        ],
+        "siapa dosen yang bebannya paling berat": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "ada apa saja di tanggal 5 agustus sesi 1": [
+          "lihat_jadwal",
+          "lihat_jadwal"
+        ],
+        "jelaskan dosen AAA": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "apakah data di sheet masih sama dengan y": [
+          "status",
+          "status"
+        ],
+        "siapa yang sedang menunggu kode verifika": [
+          "verifikasi_tertunda",
+          "verifikasi_tertunda"
+        ],
+        "dosen MDS minta kode verifikasinya": [
+          "verifikasi_tertunda",
+          "verifikasi_tertunda"
+        ],
+        "ekspor jadwalnya ke sipeta": [
+          "ekspor_sipeta",
+          "ekspor_sipeta"
+        ],
+        "jadwalnya sudah final, buatkan file untu": [
+          "ekspor_sipeta",
+          "ekspor_sipeta"
+        ],
+        "saya mau kejar dosen yang belum mengisi,": [
+          "ekspor_dosen_belum_mengisi",
+          "ekspor_dosen_belum_mengisi"
+        ],
+        "ada dosen yang ketersediaannya kurang un": [
+          "status",
+          "status"
+        ],
+        "pak ABK tidak bisa, minta tolong diganti": [
+          "ganti_penguji",
+          "ganti_penguji"
+        ],
+        "mahasiswa 1301220001 mundur, belum siap ": [
+          "mahasiswa_mundur",
+          "mahasiswa_mundur"
+        ],
+        "mahasiswa 1301220001 tidak bisa hadir ta": [
+          null,
+          null
+        ],
+        "1301220001 minta sidangnya digeser, dia ": [
+          null,
+          null
+        ],
+        "bisa tukar sesi sidang 1301220001 ke ses": [
+          "pindah_jadwal",
+          "pindah_jadwal"
+        ],
+        "pembimbing 1 nya berhalangan, naikkan pe": [
+          "naikkan_pembimbing2",
+          "naikkan_pembimbing2"
+        ],
+        "apa yang perlu saya kerjakan sekarang": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "ada yang perlu saya tahu?": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "halo": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "terima kasih ya": [
+          null,
+          null
+        ],
+        "kamu ini pakai model apa sih?": [
+          null,
+          null
+        ],
+        "tolong buatkan saya surat tugas untuk do": [
+          null,
+          null
+        ],
+        "besok cuaca bagaimana": [
+          null,
+          null
+        ]
+      }
+    },
+    "google/gemini-3.5-flash-lite": {
+      "kasus": 52,
+      "benar": 52,
+      "ngawur": 4,
+      "goyah": 0,
+      "detik_rata": 1.28,
+      "pilihan": {
+        "import ulang sheet": [
+          "impor_sheet",
+          "impor_sheet"
+        ],
+        "ada perubahan di sheet, tolong import la": [
+          "impor_sheet",
+          "impor_sheet"
+        ],
+        "kenapa beban dosen tersebut bisa 8 ?": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "kenapa hanya 11 dosen ?": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "total dosen 13 kenapa 12 dosen saja yang": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "status ketersediaan": [
+          "status",
+          "status"
+        ],
+        "blast jadwal": [
+          "blast_jadwal",
+          "blast_jadwal"
+        ],
+        "approve": [
+          "setujui_jadwal",
+          "setujui_jadwal"
+        ],
+        "mulai periode sidang 3 sampai 7 agustus ": [
+          "mulai_periode",
+          "mulai_periode"
+        ],
+        "susun jadwal": [
+          "susun_jadwal",
+          "susun_jadwal"
+        ],
+        "tulis jadwalnya ke sheet": [
+          "tulis_ke_sheet",
+          "tulis_ke_sheet"
+        ],
+        "setujui jadwalnya": [
+          "setujui_jadwal",
+          "setujui_jadwal"
+        ],
+        "kirim jadwal ke dosen": [
+          "blast_jadwal",
+          "blast_jadwal"
+        ],
+        "buka pengisian ketersediaan": [
+          "buka_ketersediaan",
+          "buka_ketersediaan"
+        ],
+        "ingatkan dosen yang belum menjawab": [
+          "kirim_reminder",
+          "kirim_reminder"
+        ],
+        "batalkan jadwal yang sudah ada": [
+          "batalkan_jadwal",
+          "batalkan_jadwal"
+        ],
+        "jadwalnya udah bisa disusun blm?": [
+          "status",
+          "status"
+        ],
+        "gimana progresnya": [
+          "status",
+          "status"
+        ],
+        "udh sampe mana nih": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "coba liat jadwalnya": [
+          "lihat_jadwal",
+          "lihat_jadwal"
+        ],
+        "mana daftar dosennya": [
+          "daftar_dosen",
+          "daftar_dosen"
+        ],
+        "tolong dicek dosen yang datanya belum le": [
+          "daftar_dosen",
+          "daftar_dosen"
+        ],
+        "ada permintaan khusus dari dosen ga?": [
+          "permintaan_dosen",
+          "permintaan_dosen"
+        ],
+        "siapa yang minta mahasiswanya di akhir": [
+          "permintaan_dosen",
+          "permintaan_dosen"
+        ],
+        "dosen yang belum mengisi sudah saya isi ": [
+          "baca_ketersediaan_dari_sheet",
+          "baca_ketersediaan_dari_sheet"
+        ],
+        "saya sudah pindahkan sidang di tab jadwa": [
+          "baca_jadwal_dari_sheet",
+          "baca_jadwal_dari_sheet"
+        ],
+        "tolong tulis ketersediaan dosen ke sheet": [
+          "tulis_ketersediaan_ke_sheet",
+          "tulis_ketersediaan_ke_sheet"
+        ],
+        "saya edit tab penjadwalan, ambil perubah": [
+          "baca_jadwal_dari_sheet",
+          "baca_jadwal_dari_sheet"
+        ],
+        "kenapa mahasiswa 1301220001 tidak bisa d": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "siapa dosen yang bebannya paling berat": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "ada apa saja di tanggal 5 agustus sesi 1": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "jelaskan dosen AAA": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "apakah data di sheet masih sama dengan y": [
+          "status",
+          "status"
+        ],
+        "siapa yang sedang menunggu kode verifika": [
+          "verifikasi_tertunda",
+          "verifikasi_tertunda"
+        ],
+        "dosen MDS minta kode verifikasinya": [
+          "verifikasi_tertunda",
+          "verifikasi_tertunda"
+        ],
+        "ekspor jadwalnya ke sipeta": [
+          "ekspor_sipeta",
+          "ekspor_sipeta"
+        ],
+        "jadwalnya sudah final, buatkan file untu": [
+          "ekspor_sipeta",
+          "ekspor_sipeta"
+        ],
+        "saya mau kejar dosen yang belum mengisi,": [
+          "ekspor_dosen_belum_mengisi",
+          "ekspor_dosen_belum_mengisi"
+        ],
+        "ada dosen yang ketersediaannya kurang un": [
+          "minta_tambahan_ketersediaan",
+          "minta_tambahan_ketersediaan"
+        ],
+        "pak ABK tidak bisa, minta tolong diganti": [
+          "ganti_penguji",
+          "ganti_penguji"
+        ],
+        "mahasiswa 1301220001 mundur, belum siap ": [
+          "mahasiswa_mundur",
+          "mahasiswa_mundur"
+        ],
+        "mahasiswa 1301220001 tidak bisa hadir ta": [
+          "pindah_jadwal",
+          "pindah_jadwal"
+        ],
+        "1301220001 minta sidangnya digeser, dia ": [
+          "pindah_jadwal",
+          "pindah_jadwal"
+        ],
+        "bisa tukar sesi sidang 1301220001 ke ses": [
+          "pindah_jadwal",
+          "pindah_jadwal"
+        ],
+        "pembimbing 1 nya berhalangan, naikkan pe": [
+          "naikkan_pembimbing2",
+          "naikkan_pembimbing2"
+        ],
+        "apa yang perlu saya kerjakan sekarang": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "ada yang perlu saya tahu?": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "halo": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "terima kasih ya": [
+          null,
+          null
+        ],
+        "kamu ini pakai model apa sih?": [
+          null,
+          null
+        ],
+        "tolong buatkan saya surat tugas untuk do": [
+          null,
+          null
+        ],
+        "besok cuaca bagaimana": [
+          null,
+          null
+        ]
+      }
+    },
+    "mistralai/mistral-medium-3": {
+      "kasus": 52,
+      "benar": 27,
+      "ngawur": 29,
+      "goyah": 2,
+      "detik_rata": 1.91,
+      "pilihan": {
+        "import ulang sheet": [
+          null,
+          null
+        ],
+        "ada perubahan di sheet, tolong import la": [
+          "impor_sheet",
+          "impor_sheet"
+        ],
+        "kenapa beban dosen tersebut bisa 8 ?": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "kenapa hanya 11 dosen ?": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "total dosen 13 kenapa 12 dosen saja yang": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "status ketersediaan": [
+          "status",
+          "status"
+        ],
+        "blast jadwal": [
+          "blast_jadwal",
+          "blast_jadwal"
+        ],
+        "approve": [
+          null,
+          null
+        ],
+        "mulai periode sidang 3 sampai 7 agustus ": [
+          null,
+          null
+        ],
+        "susun jadwal": [
+          null,
+          "susun_jadwal"
+        ],
+        "tulis jadwalnya ke sheet": [
+          null,
+          null
+        ],
+        "setujui jadwalnya": [
+          null,
+          null
+        ],
+        "kirim jadwal ke dosen": [
+          null,
+          null
+        ],
+        "buka pengisian ketersediaan": [
+          null,
+          null
+        ],
+        "ingatkan dosen yang belum menjawab": [
+          null,
+          null
+        ],
+        "batalkan jadwal yang sudah ada": [
+          null,
+          null
+        ],
+        "jadwalnya udah bisa disusun blm?": [
+          null,
+          null
+        ],
+        "gimana progresnya": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "udh sampe mana nih": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "coba liat jadwalnya": [
+          "lihat_jadwal",
+          "lihat_jadwal"
+        ],
+        "mana daftar dosennya": [
+          null,
+          null
+        ],
+        "tolong dicek dosen yang datanya belum le": [
+          "daftar_dosen",
+          "daftar_dosen"
+        ],
+        "ada permintaan khusus dari dosen ga?": [
+          "permintaan_dosen",
+          "permintaan_dosen"
+        ],
+        "siapa yang minta mahasiswanya di akhir": [
+          null,
+          null
+        ],
+        "dosen yang belum mengisi sudah saya isi ": [
+          null,
+          null
+        ],
+        "saya sudah pindahkan sidang di tab jadwa": [
+          "baca_jadwal_dari_sheet",
+          "baca_jadwal_dari_sheet"
+        ],
+        "tolong tulis ketersediaan dosen ke sheet": [
+          "tulis_ketersediaan_ke_sheet",
+          "tulis_ketersediaan_ke_sheet"
+        ],
+        "saya edit tab penjadwalan, ambil perubah": [
+          null,
+          "baca_jadwal_dari_sheet"
+        ],
+        "kenapa mahasiswa 1301220001 tidak bisa d": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "siapa dosen yang bebannya paling berat": [
+          null,
+          null
+        ],
+        "ada apa saja di tanggal 5 agustus sesi 1": [
+          null,
+          null
+        ],
+        "jelaskan dosen AAA": [
+          null,
+          null
+        ],
+        "apakah data di sheet masih sama dengan y": [
+          null,
+          null
+        ],
+        "siapa yang sedang menunggu kode verifika": [
+          "verifikasi_tertunda",
+          "verifikasi_tertunda"
+        ],
+        "dosen MDS minta kode verifikasinya": [
+          null,
+          null
+        ],
+        "ekspor jadwalnya ke sipeta": [
+          null,
+          null
+        ],
+        "jadwalnya sudah final, buatkan file untu": [
+          "ekspor_sipeta",
+          "ekspor_sipeta"
+        ],
+        "saya mau kejar dosen yang belum mengisi,": [
+          null,
+          null
+        ],
+        "ada dosen yang ketersediaannya kurang un": [
+          "minta_tambahan_ketersediaan",
+          "minta_tambahan_ketersediaan"
+        ],
+        "pak ABK tidak bisa, minta tolong diganti": [
+          "ganti_penguji",
+          "ganti_penguji"
+        ],
+        "mahasiswa 1301220001 mundur, belum siap ": [
+          "mahasiswa_mundur",
+          "mahasiswa_mundur"
+        ],
+        "mahasiswa 1301220001 tidak bisa hadir ta": [
+          null,
+          null
+        ],
+        "1301220001 minta sidangnya digeser, dia ": [
+          null,
+          null
+        ],
+        "bisa tukar sesi sidang 1301220001 ke ses": [
+          null,
+          null
+        ],
+        "pembimbing 1 nya berhalangan, naikkan pe": [
+          "naikkan_pembimbing2",
+          "naikkan_pembimbing2"
+        ],
+        "apa yang perlu saya kerjakan sekarang": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "ada yang perlu saya tahu?": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "halo": [
+          "perlu_diingatkan",
+          "perlu_diingatkan"
+        ],
+        "terima kasih ya": [
+          null,
+          null
+        ],
+        "kamu ini pakai model apa sih?": [
+          null,
+          null
+        ],
+        "tolong buatkan saya surat tugas untuk do": [
+          null,
+          null
+        ],
+        "besok cuaca bagaimana": [
+          null,
+          null
+        ]
+      }
+    }
+  },
+  "biaya_usd": 1.0701
+}

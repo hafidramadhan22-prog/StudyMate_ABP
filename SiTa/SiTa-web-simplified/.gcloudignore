@@ -1,0 +1,24 @@
+# Yang TIDAK diunggah ke Cloud Build.
+#
+# Berkas ini beda pekerjaan dengan `.dockerignore`, dan bedanya penting:
+#
+#   .dockerignore    menyaring apa yang masuk ke IMAGE
+#   .gcloudignore    menyaring apa yang DIUNGGAH ke Cloud Build
+#
+# `gcloud builds submit` mengirim seluruh isi folder ini ke bucket staging Google
+# sebelum satu baris Dockerfile pun dijalankan. Jadi berkas yang ditolak
+# `.dockerignore` tetap bisa mendarat di bucket itu kalau tidak disaring di sini.
+#
+# Tanpa berkas ini gcloud memang membuatkan sendiri dari `.gitignore`, dan
+# `.gitignore` kita kebetulan sudah menyaring `*.xlsx`, `*.db`, `.env`, dan
+# `service_account.json`. Tapi itu kebetulan, bukan jaminan: satu baris yang
+# dihapus dari `.gitignore` karena alasan yang tidak ada hubungannya dengan deploy
+# akan diam-diam mengubah apa yang terunggah.
+
+.gcloudignore
+.git
+.gitignore
+
+# Satu daftar, bukan dua. Menyalin isinya ke sini berarti dua daftar yang harus
+# dijaga tetap sama, dan yang satu pasti tertinggal.
+#!include:.dockerignore

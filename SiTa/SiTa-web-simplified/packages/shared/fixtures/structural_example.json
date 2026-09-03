@@ -1,0 +1,37 @@
+{
+  "_comment": "Worked example: DEMO §3 'Rapat Kurikulum' — 6 dosen, 120 min, INFEASIBLE -> one rung proposed (FR-J4-06 v1.7). Part of the M0 exit gate (ARCHITECTURE §2).",
+  "request": {
+    "request_id": 101,
+    "jenis": "rapat_struktural",
+    "slot_model": "continuous",
+    "window_start": "2026-07-15",
+    "window_end": "2026-07-17",
+    "participants": [1, 2, 3, 4, 5, 6],
+    "duration_minutes": 120,
+    "n_options": 3,
+    "seed": 42,
+    "round": 1,
+    "availability": [
+      {"dosen_id": 1, "free": [{"starts_at": "2026-07-15T09:00:00+07:00", "ends_at": "2026-07-15T12:00:00+07:00"}]},
+      {"dosen_id": 2, "free": [{"starts_at": "2026-07-15T13:00:00+07:00", "ends_at": "2026-07-15T15:00:00+07:00"}]},
+      {"dosen_id": 3, "free": [{"starts_at": "2026-07-16T09:00:00+07:00", "ends_at": "2026-07-16T11:00:00+07:00"}]},
+      {"dosen_id": 4, "free": [{"starts_at": "2026-07-16T13:00:00+07:00", "ends_at": "2026-07-16T15:00:00+07:00"}]},
+      {"dosen_id": 5, "free": [{"starts_at": "2026-07-17T09:00:00+07:00", "ends_at": "2026-07-17T11:00:00+07:00"}]},
+      {"dosen_id": 6, "free": [{"starts_at": "2026-07-17T13:00:00+07:00", "ends_at": "2026-07-17T15:00:00+07:00"}]}
+    ],
+    "preferences": [
+      {"dosen_id": 3, "bagian_hari": "pagi"}
+    ]
+  },
+  "response": {
+    "request_id": 101,
+    "status": "infeasible",
+    "next_relaxation": {
+      "rung": "R1",
+      "description": "Perluas rentang ke 20–24 Juli",
+      "preview": "3 slot ditemukan"
+    },
+    "solve_ms": 180,
+    "seed": 42
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "_comment": "Worked example: sidang window (discrete slot = tanggal x sesi x room — v1.4). Session times from the `sessions` table (v1.8). 2 students, feasible. Part of the M0 exit gate (ARCHITECTURE §2).",
+  "request": {
+    "request_id": 202,
+    "jenis": "sidang_window",
+    "slot_model": "discrete",
+    "window_start": "2026-08-03",
+    "window_end": "2026-08-14",
+    "n_options": 1,
+    "seed": 7,
+    "round": 1,
+    "availability": [
+      {"dosen_id": 10, "free": [{"starts_at": "2026-08-05T08:00:00+07:00", "ends_at": "2026-08-05T16:30:00+07:00"}]},
+      {"dosen_id": 11, "free": [{"starts_at": "2026-08-05T08:00:00+07:00", "ends_at": "2026-08-05T11:30:00+07:00"}]},
+      {"dosen_id": 12, "free": [{"starts_at": "2026-08-05T10:00:00+07:00", "ends_at": "2026-08-05T16:30:00+07:00"}]},
+      {"dosen_id": 13, "free": [{"starts_at": "2026-08-05T08:00:00+07:00", "ends_at": "2026-08-05T16:30:00+07:00"}]}
+    ],
+    "preferences": [],
+    "j3": {
+      "sessions": [
+        {"sesi": 1, "starts_at": "08:00:00", "ends_at": "09:30:00"},
+        {"sesi": 2, "starts_at": "10:00:00", "ends_at": "11:30:00"},
+        {"sesi": 3, "starts_at": "13:00:00", "ends_at": "14:30:00"},
+        {"sesi": 4, "starts_at": "15:00:00", "ends_at": "16:30:00"}
+      ],
+      "room_ids": [1, 2],
+      "students": [
+        {
+          "nim": "1301223001", "nama": "Rizky Pratama",
+          "email": "rizkypratama@student.telkomuniversity.ac.id",
+          "judul": "Deteksi anomali jaringan kampus", "skema": "reguler",
+          "prodi": "S1 Teknologi Informasi", "kk": ["CITI"],
+          "p1_dosen_id": 10, "p2_dosen_id": 11, "topik_proposal_id": 55
+        },
+        {
+          "nim": "1301223002", "nama": "Siti Rahma",
+          "email": "sitirahma@student.telkomuniversity.ac.id",
+          "judul": "Sistem rekomendasi topik TA lintas KK", "skema": "terjadwal",
+          "prodi": "S1 RPL", "kk": ["DSIS", "SEAL"],
+          "p1_dosen_id": 12, "p2_dosen_id": null, "topik_proposal_id": 56
+        }
+      ],
+      "supervisor_neq_examiner": true,
+      "examiner_same_kk": true,
+      "balancing_mode": "soft_quota",
+      "quota": 4,
+      "min_gap_minutes": 30
+    }
+  },
+  "response": {
+    "request_id": 202,
+    "status": "feasible",
+    "assignments": [
+      {
+        "nim": "1301223001", "tanggal": "2026-08-05", "sesi": 1, "room_id": 1,
+        "penguji1_dosen_id": 12, "penguji2_dosen_id": 13,
+        "explanation": "Penguji KK CITI, bukan pembimbing; Sesi 1 (08.00–09.30), Ruang 1 — tanpa bentrok."
+      },
+      {
+        "nim": "1301223002", "tanggal": "2026-08-05", "sesi": 2, "room_id": 2,
+        "penguji1_dosen_id": 10, "penguji2_dosen_id": 13,
+        "explanation": "Judul lintas 2 KK (DSIS+SEAL) — penguji lintas-KK diizinkan (v1.6); jeda ≥30 menit terpenuhi."
+      }
+    ],
+    "load": {"min": 1, "max": 2, "median": 1.5, "warnings": []},
+    "solve_ms": 950,
+    "seed": 7
+  }
+}

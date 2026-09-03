@@ -1,0 +1,24 @@
+# Diperiksa 13 Agustus dengan menelusuri import yang benar-benar ada. fastapi,
+# uvicorn, dan pydantic dibuang: ketiganya sisa rencana kickoff yang server
+# FastAPI-nya tidak pernah dibangun, tidak satu pun berkas mengimpornya, dan
+# fastapi bahkan tidak terpasang di mesin ini. Webhook memakai http.server dari
+# pustaka standar, cukup untuk 3.660 permintaan setahun.
+sqlalchemy>=2.0
+python-dotenv
+
+gspread               # Google Sheets read/write, the admin surface (W-01..W-03)
+google-auth           # service account credentials for gspread
+
+google-genai          # Gemini API, NLU fallback when the rules miss
+requests              # local Ollama calls, kept for the eval harness
+
+openpyxl              # .xlsx import path (D-02)
+ortools               # CP-SAT, stage 3. Diimpor apps/solver, tapi bot memanggil
+                      # solver lewat import biasa jadi satu image tetap perlu
+psutil                # ukur puncak memori solver di penjadwal/bench.py
+
+psycopg2-binary       # driver Postgres. Cloud Run tidak punya disk yang bertahan,
+                      # jadi SQLite di sana hilang tiap kontainernya mati
+alembic               # pemilik skema di luar SQLite, lihat init_db di app/db.py.
+                      # Ikut masuk image supaya `alembic upgrade head` bisa
+                      # dijalankan dari kontainer yang sama persis dengan botnya

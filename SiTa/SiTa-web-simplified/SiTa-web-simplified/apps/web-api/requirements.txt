@@ -1,0 +1,9 @@
+fastapi>=0.133,<1
+uvicorn[standard]>=0.41,<1
+SQLAlchemy>=2.0,<3
+psycopg[binary]>=3.2,<4
+pydantic-settings>=2.13,<3
+httpx>=0.28,<1
+cryptography>=46,<47
+mcp>=1.28,<2
+pytest>=8,<9

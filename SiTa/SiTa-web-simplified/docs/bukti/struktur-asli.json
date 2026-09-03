@@ -1,0 +1,86 @@
+{
+  "struktur_asli": {
+    "mahasiswa": 454,
+    "dosen_terdaftar": 184,
+    "dosen_membimbing": 99,
+    "punya_pembimbing_2": 0.392,
+    "bimbingan_per_dosen": {
+      "maks": 40,
+      "p90": 15,
+      "tengah": 4,
+      "rata": 6.4
+    },
+    "calon_sah_per_mahasiswa": {
+      "2": 223,
+      "3": 17,
+      "4": 214
+    },
+    "pasangan_penguji_mungkin": {
+      "1": 223,
+      "3": 17,
+      "6": 214
+    },
+    "jfa_calon_penguji": {
+      "Lektor": 525,
+      "Asisten Ahli": 341,
+      "Njad": 341,
+      "Lektor Kepala": 112,
+      "Tidak Tercatat": 33,
+      "Guru Besar": 1
+    }
+  },
+  "struktur_buatan": {
+    "mahasiswa": 454,
+    "dosen_terdaftar": 206,
+    "dosen_membimbing": 198,
+    "punya_pembimbing_2": 0.487,
+    "bimbingan_per_dosen": {
+      "maks": 7,
+      "p90": 6,
+      "tengah": 3.5,
+      "rata": 3.4
+    },
+    "calon_sah_per_mahasiswa": {
+      "6": 454
+    },
+    "pasangan_penguji_mungkin": {
+      "15": 454
+    },
+    "jfa_calon_penguji": {
+      "Asisten Ahli": 1218,
+      "Lektor Kepala": 565,
+      "Lektor": 504,
+      "Njad": 437
+    }
+  },
+  "pra_periksa": {},
+  "pra_periksa_jumlah": 0,
+  "periode_hari": 30,
+  "worker": 2,
+  "asli": {
+    "status": "UNKNOWN",
+    "detik": 308.3,
+    "puncak_mb": 976,
+    "mahasiswa": 454,
+    "terjadwal": 0,
+    "pelanggaran": 0,
+    "_contoh_dicetak": 0,
+    "beban_min": 0,
+    "beban_maks": 0,
+    "sebab": {
+      "lain": 1
+    }
+  },
+  "buatan": {
+    "status": "OPTIMAL",
+    "detik": 66.2,
+    "puncak_mb": 1940,
+    "mahasiswa": 454,
+    "terjadwal": 454,
+    "pelanggaran": 0,
+    "_contoh_dicetak": 0,
+    "beban_min": 3,
+    "beban_maks": 12,
+    "sebab": {}
+  }
+}

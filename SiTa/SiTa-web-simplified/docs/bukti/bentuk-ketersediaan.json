@@ -1,0 +1,36 @@
+{
+  "jawaban_dibaca": 951,
+  "menyatakan_bebas": 124,
+  "tidak_terurai_aturan": 173,
+  "dosen_dengan_blokir": 512,
+  "porsi_hari_kerja_diblokir": {
+    "rata": 0.317,
+    "tengah": 0.143,
+    "p90": 1.0,
+    "blokir_penuh": 83
+  },
+  "panjang_rentang_berurutan": {
+    "rata": 2.36,
+    "tengah": 2,
+    "maks": 5,
+    "sebaran": {
+      "1": 720,
+      "2": 299,
+      "3": 119,
+      "4": 28,
+      "5": 367
+    }
+  },
+  "sehari_penuh_vs_per_sesi": {
+    "sehari_penuh": 2088,
+    "per_sesi": 4741,
+    "porsi_sehari_penuh": 0.306
+  },
+  "penumpukan_hari": {
+    "Senin": 0.181,
+    "Selasa": 0.163,
+    "Rabu": 0.17,
+    "Kamis": 0.142,
+    "Jumat": 0.146
+  }
+}

@@ -1,0 +1,37 @@
+# Bot dosen. Polling, bukan webhook: di satu VM yang memang hidup terus, polling
+# menghilangkan seluruh urusan sertifikat, secret header, dan cold start, dan
+# waktu tanggapnya konsisten karena prosesnya tidak pernah tidur.
+#
+# Kalau nanti pindah ke Cloud Run, yang dipakai app/webhook.py dan berkas ini
+# tidak ikut. Keduanya sengaja dibiarkan hidup berdampingan.
+[Unit]
+Description=SiTa bot dosen
+After=network-online.target cloudsql.service
+Wants=network-online.target
+# Tanpa Cloud SQL Auth Proxy tidak ada basis data sama sekali.
+Requires=cloudsql.service
+# Kalau gagal 5 kali dalam 5 menit, berhenti mencoba. Itu bukan gangguan jaringan
+# melainkan salah konfigurasi, dan mengulanginya seribu kali tidak memperbaikinya.
+# Kunci ini milik [Unit]: ditaruh di [Service] systemd mengabaikannya dengan
+# peringatan yang mudah terlewat di antara baris start.
+StartLimitBurst=5
+StartLimitIntervalSec=300
+
+[Service]
+Type=simple
+User=LENOVO
+WorkingDirectory=/home/LENOVO/sita/api
+EnvironmentFile=/home/LENOVO/sita/.env
+ExecStart=/home/LENOVO/sita-venv/bin/python -u -m app.bot_dosen
+
+# Bot yang mati sama saja dengan dosen yang tidak pernah dibalas, dan tidak ada
+# yang memberi tahu. Selalu hidupkan lagi, tapi beri jeda supaya kegagalan yang
+# berulang tidak jadi banjir log.
+Restart=always
+RestartSec=10
+
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

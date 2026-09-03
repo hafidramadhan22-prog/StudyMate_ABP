@@ -1,0 +1,141 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Palet terkunci proyek (light mode saja):
+  primary #D32F2F, soft #F8BBD0, putih #FFFFFF,
+  teks #000000 / #616161, garis #BDBDBD.
+  Tidak ada warna di luar palet; variasi hanya lewat opasitas.
+*/
+:root {
+  --color-primary: #d32f2f;
+  --color-primary-soft: #f8bbd0;
+  --color-background: #ffffff;
+  --color-surface: #ffffff;
+  --color-text-primary: #000000;
+  --color-text-secondary: #616161;
+  --color-border: #bdbdbd;
+  color: var(--color-text-primary);
+  background: var(--color-background);
+  font-family:
+    system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial,
+    sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--color-background);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  color: #ffffff;
+  background: rgba(211, 47, 47, 0.9);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid rgba(211, 47, 47, 0.35);
+  outline-offset: 3px;
+}
+
+@layer components {
+  .app-canvas {
+    background-color: var(--color-background);
+  }
+
+  .card {
+    @apply rounded-xl border border-line/50 bg-white p-5 sm:p-6;
+  }
+
+  .button-base {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 whitespace-nowrap rounded-lg px-4 py-2.5 text-sm font-semibold transition-all duration-200 ease-out shadow-sm disabled:pointer-events-none disabled:opacity-50;
+  }
+
+  .button-primary {
+    @apply button-base bg-primary text-white hover:scale-[0.98] hover:shadow-md active:scale-[0.95] active:shadow-lg;
+  }
+
+  .button-secondary {
+    @apply button-base border border-line bg-white text-ink hover:bg-black/[0.02] hover:scale-[0.98] hover:shadow-md active:scale-[0.95] active:shadow-lg;
+  }
+
+  .button-danger {
+    @apply button-base border border-primary bg-white text-primary hover:bg-primary/[0.06] hover:scale-[0.98] hover:shadow-md active:scale-[0.95] active:shadow-lg;
+  }
+
+  .button-ghost {
+    @apply button-base text-muted shadow-none hover:bg-black/[0.04] hover:text-ink hover:scale-[0.98] active:scale-[0.95];
+  }
+
+  .icon-button {
+    @apply inline-grid h-10 w-10 shrink-0 place-items-center rounded-lg text-muted transition-all duration-200 ease-out hover:bg-black/[0.05] hover:text-ink active:scale-[0.92];
+  }
+
+  .input {
+    @apply block min-h-11 w-full rounded-lg border border-line bg-white px-3.5 py-2.5 text-sm text-ink transition duration-150 placeholder:text-muted hover:border-muted/70 focus:border-primary focus:outline-none focus:ring-4 focus:ring-primary/10 disabled:cursor-not-allowed disabled:bg-black/[0.03];
+  }
+
+  .select {
+    @apply input appearance-none bg-[linear-gradient(45deg,transparent_50%,#616161_50%),linear-gradient(135deg,#616161_50%,transparent_50%)] bg-[position:calc(100%-16px)_50%,calc(100%-11px)_50%] bg-[size:5px_5px,5px_5px] bg-no-repeat pr-9;
+  }
+
+  .login-stage {
+    @apply min-h-[100dvh] bg-white;
+  }
+
+  .nav-scrollbar {
+    scrollbar-width: none;
+  }
+
+  .nav-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .skip-link {
+    @apply fixed left-4 top-3 z-[100] -translate-y-20 rounded-lg bg-ink px-4 py-2 text-sm font-bold text-white transition focus:translate-y-0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

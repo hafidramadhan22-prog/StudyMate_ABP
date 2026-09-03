@@ -1,0 +1,47 @@
+# Yang TIDAK boleh ikut masuk image.
+#
+# Image ini diunggah ke Artifact Registry, jadi apa pun yang tersalin ke dalamnya
+# ikut tersimpan di sana. `COPY apps/api ./apps/api` tanpa berkas ini akan membawa
+# `sita.db` beserta isinya: nama dosen, email, dan jawaban ketersediaan. Itu jenis
+# kebocoran yang sama persis dengan yang pembersihan riwayat git kemarin cabut, cuma
+# pindah tempat.
+#
+# JANGAN percaya berkas ini tanpa memeriksanya. Cara memastikannya ada di
+# `infra/README.md`: lihat isi image yang jadi, bukan daftar di sini.
+
+# Basis data. Yang di produksi Cloud SQL, jadi tidak ada satu pun alasan
+# membawa berkas .db ke dalam image.
+*.db
+*.db-journal
+*.db-wal
+.uji/
+
+# Rahasia. Di Cloud Run semuanya datang dari Secret Manager.
+.env
+.env.*
+!.env.example
+service_account.json
+*credentials*.json
+
+# Data sungguhan. Sheet dosen dan mahasiswa dipakai saat impor, dari Google Sheets,
+# bukan dari berkas yang menumpang image.
+*.xlsx
+*.csv
+keluaran/
+backups/
+postgres-data/
+
+# Tidak dipakai saat jalan.
+.git/
+.github/
+docs/
+hermes-test/
+panduan/
+apps/web/
+*.md
+!apps/api/README.md
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/

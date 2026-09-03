@@ -1,0 +1,46 @@
+# SiTa dev stack — portable by design (laptop -> Azure Student VPS -> on-prem server)
+services:
+  postgres:
+    image: postgres:16
+    env_file: .env
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: ${POSTGRES_DB}
+    ports: ["5432:5432"]
+    volumes: ["./postgres-data:/var/lib/postgresql/data"]
+
+  # Nightly pg_dump, 7-day retention (NFR-08). Restore: see infra/README.md. backups/ is gitignored (lecturer data).
+  backup:
+    image: postgres:16
+    env_file: .env
+    depends_on: [postgres]
+    entrypoint: >
+      sh -c 'while true; do
+        PGPASSWORD=$$POSTGRES_PASSWORD pg_dump -h postgres -U $$POSTGRES_USER $$POSTGRES_DB
+          > /backups/sita-$$(date +%F).sql;
+        find /backups -name "sita-*.sql" -mtime +7 -delete;
+        sleep 86400;
+      done'
+    volumes: ["./backups:/backups"]
+
+  # Backend website SiTa. Backend bot/Hermes tetap berada di apps/api.
+  web-api:
+    build: ./apps/web-api
+    env_file: .env
+    environment:
+      SITA_DATABASE_URL: postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB}
+      SITA_ALLOWED_ORIGINS: http://localhost:5173
+      SITA_PUBLIC_WEB_URL: http://localhost:5173
+    ports: ["8000:8000"]
+    depends_on: [postgres]
+
+  # Ollama (NLU model, qwen3) — run native on the dev laptop if RAM is tight; this service is for a server.
+  # ollama:
+  #   image: ollama/ollama:latest
+  #   ports: ["11434:11434"]
+  #   volumes: ["./ollama-data:/root/.ollama"]
+
+# Hermes Agent (the orchestrator — replaces n8n, v1.5) runs on the Azure GPU VM, NOT in this compose:
+# it needs ~24 GB for its local tool-calling model. See infra/ + .env (HERMES_*).
+# apps/api & apps/solver: add here after the M0 scaffold (see each README).

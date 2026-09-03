@@ -1,0 +1,19 @@
+{
+  "status": "OPTIMAL",
+  "detik": 25.08,
+  "mahasiswa": 437,
+  "terjadwal": 437,
+  "pelanggaran": [],
+  "di_luar_model": [
+    "C12",
+    "C14",
+    "C15",
+    "C17",
+    "C18",
+    "C5",
+    "C8"
+  ],
+  "beban_min": 3,
+  "beban_maks": 11,
+  "tak_terjadwal": []
+}

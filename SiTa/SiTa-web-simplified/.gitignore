@@ -1,0 +1,66 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.venv/
+.ven/
+.env
+*.zip
+*.local
+.n8n/
+postgres-data/
+ollama-data/
+.DS_Store
+
+# Real data with personal info — keep LOCAL, never commit (lecturer contacts, student NIM/names).
+# Provided out-of-band per docs; the repo holds the import code + schema, not the raw data.
+*.xlsx
+~$*
+# DB dumps contain the same lecturer data (NFR-08 backups)
+backups/
+
+# Service account key and local SQLite DB — secrets and data, never commit.
+service_account.json
+*.db
+# Sidekick WAL. Muncul sejak journal_mode=WAL dinyalakan di app/db.py 19
+# Agustus, dan isinya transaksi yang belum masuk ke .db utama: sama
+# pribadinya dengan basis datanya sendiri.
+*.db-wal
+*.db-shm
+
+# Import output holds real lecturer and student data. Local only.
+laporan_impor.txt
+kekurangan_dosen.csv
+apps/api/laporan_impor.txt
+apps/api/kekurangan_dosen.csv
+
+# Corpus report quotes real lecturer sentences. Local only.
+laporan_sheet.txt
+apps/api/laporan_sheet.txt
+laporan_korpus.txt
+apps/api/laporan_korpus.txt
+
+# Bake-off results quote real lecturer sentences verbatim, including sick leave and
+# family reasons. The aggregate table belongs in docs; the sentences never leave here.
+#
+# Sejak 12 Agustus berkas hasilnya tidak lagi menyalin kalimatnya, hanya nomor urut dan
+# angkanya. Barisnya tetap di sini: gitignore ini pagar kedua, dan pagar kedua berguna
+# justru ketika pagar pertama lupa dipasang lagi nanti.
+bakeoff-hasil*.json
+
+# Kunci jawaban bake-off NLU. Isinya jawaban per NOMOR URUT tanpa kalimatnya, jadi
+# sendirian ia tidak membocorkan apa pun. Tetap ditahan di sini karena dipasangkan dengan
+# korpus di mesin ini ia memberi tahu isi tiap kalimat, dan korpus itu memuat NIM, nama
+# mahasiswa, dan alasan sakit.
+label_nlu.json
+
+# Basis data buangan milik uji mandiri. Tiap uji menamai miliknya sendiri dan sengaja
+# tidak menghapusnya sesudah selesai: kalau satu uji gagal, basis data itu hal pertama
+# yang dibuka. Dulu semuanya berserakan di root ini, 33 berkas, sebagiannya milik uji
+# yang namanya sudah tidak ada di mana pun.
+.uji/
+
+# Hasil ekspor untuk admin: berkas SIPETA dan daftar dosen yang belum mengisi.
+# Keduanya MEMUAT nama mahasiswa dan dosen sungguhan. Tidak boleh masuk repositori.
+keluaran/
+.tautan-dasar.json

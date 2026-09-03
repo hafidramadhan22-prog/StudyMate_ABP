@@ -1,0 +1,281 @@
+{
+  "hasil": {
+    "z-ai/glm-4.7-flash": {
+      "kasus": 15,
+      "benar": 14,
+      "ngawur": 1,
+      "goyah": 3,
+      "detik_rata": 4.67,
+      "pilihan": {
+        "import ulang sheet": [
+          "impor_sheet",
+          "impor_sheet"
+        ],
+        "ada perubahan di sheet, tolong import la": [
+          "impor_sheet",
+          null
+        ],
+        "susun jadwal": [
+          "susun_jadwal",
+          "susun_jadwal"
+        ],
+        "kenapa beban dosen tersebut bisa 8 ?": [
+          null,
+          "jelaskan"
+        ],
+        "kenapa hanya 11 dosen ?": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "total dosen 13 kenapa 12 dosen saja yang": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "status ketersediaan": [
+          "status",
+          "status"
+        ],
+        "siapa yang belum menghubungkan akun": [
+          "status",
+          "verifikasi_tertunda"
+        ],
+        "tulis jadwalnya ke sheet": [
+          "tulis_ke_sheet",
+          "tulis_ke_sheet"
+        ],
+        "setujui jadwalnya": [
+          "setujui_jadwal",
+          "setujui_jadwal"
+        ],
+        "blast jadwal ke dosen": [
+          "blast_jadwal",
+          "blast_jadwal"
+        ],
+        "batalkan jadwal yang sudah ada": [
+          "batalkan_jadwal",
+          "batalkan_jadwal"
+        ],
+        "dosen yang belum mengisi sudah saya isi ": [
+          "baca_ketersediaan_dari_sheet",
+          "baca_ketersediaan_dari_sheet"
+        ],
+        "saya sudah pindahkan sidang di tab jadwa": [
+          "baca_jadwal_dari_sheet",
+          "baca_jadwal_dari_sheet"
+        ],
+        "ingatkan dosen yang belum menjawab": [
+          "kirim_reminder",
+          "kirim_reminder"
+        ]
+      }
+    },
+    "deepseek/deepseek-v4-flash": {
+      "kasus": 15,
+      "benar": 11,
+      "ngawur": 1,
+      "goyah": 5,
+      "detik_rata": 4.16,
+      "pilihan": {
+        "import ulang sheet": [
+          "impor_sheet",
+          "impor_sheet"
+        ],
+        "ada perubahan di sheet, tolong import la": [
+          "status",
+          "impor_sheet"
+        ],
+        "susun jadwal": [
+          "susun_jadwal",
+          "susun_jadwal"
+        ],
+        "kenapa beban dosen tersebut bisa 8 ?": [
+          null,
+          "jelaskan"
+        ],
+        "kenapa hanya 11 dosen ?": [
+          "status",
+          "status"
+        ],
+        "total dosen 13 kenapa 12 dosen saja yang": [
+          "jelaskan",
+          null
+        ],
+        "status ketersediaan": [
+          "status",
+          "status"
+        ],
+        "siapa yang belum menghubungkan akun": [
+          "status",
+          "verifikasi_tertunda"
+        ],
+        "tulis jadwalnya ke sheet": [
+          "status",
+          "tulis_ke_sheet"
+        ],
+        "setujui jadwalnya": [
+          "status",
+          "status"
+        ],
+        "blast jadwal ke dosen": [
+          "blast_jadwal",
+          "blast_jadwal"
+        ],
+        "batalkan jadwal yang sudah ada": [
+          "batalkan_jadwal",
+          "batalkan_jadwal"
+        ],
+        "dosen yang belum mengisi sudah saya isi ": [
+          "baca_ketersediaan_dari_sheet",
+          "baca_ketersediaan_dari_sheet"
+        ],
+        "saya sudah pindahkan sidang di tab jadwa": [
+          "baca_jadwal_dari_sheet",
+          "baca_jadwal_dari_sheet"
+        ],
+        "ingatkan dosen yang belum menjawab": [
+          "kirim_reminder",
+          "kirim_reminder"
+        ]
+      }
+    },
+    "google/gemini-2.5-flash-lite": {
+      "kasus": 15,
+      "benar": 0,
+      "ngawur": 9,
+      "goyah": 0,
+      "detik_rata": 2.3,
+      "pilihan": {
+        "import ulang sheet": [
+          null,
+          null
+        ],
+        "ada perubahan di sheet, tolong import la": [
+          null,
+          null
+        ],
+        "susun jadwal": [
+          "default_api.susun_jadwal",
+          "default_api.susun_jadwal"
+        ],
+        "kenapa beban dosen tersebut bisa 8 ?": [
+          null,
+          null
+        ],
+        "kenapa hanya 11 dosen ?": [
+          null,
+          null
+        ],
+        "total dosen 13 kenapa 12 dosen saja yang": [
+          null,
+          null
+        ],
+        "status ketersediaan": [
+          null,
+          null
+        ],
+        "siapa yang belum menghubungkan akun": [
+          null,
+          null
+        ],
+        "tulis jadwalnya ke sheet": [
+          "default_api.tulis_ke_sheet",
+          "default_api.tulis_ke_sheet"
+        ],
+        "setujui jadwalnya": [
+          "default_api.setujui_jadwal",
+          "default_api.setujui_jadwal"
+        ],
+        "blast jadwal ke dosen": [
+          "default_api.blast_jadwal",
+          "default_api.blast_jadwal"
+        ],
+        "batalkan jadwal yang sudah ada": [
+          null,
+          null
+        ],
+        "dosen yang belum mengisi sudah saya isi ": [
+          "default_api.baca_ketersediaan_dari_sheet",
+          "default_api.baca_ketersediaan_dari_sheet"
+        ],
+        "saya sudah pindahkan sidang di tab jadwa": [
+          "default_api.baca_jadwal_dari_sheet",
+          "default_api.baca_jadwal_dari_sheet"
+        ],
+        "ingatkan dosen yang belum menjawab": [
+          null,
+          null
+        ]
+      }
+    },
+    "google/gemini-3.1-flash-lite": {
+      "kasus": 15,
+      "benar": 15,
+      "ngawur": 0,
+      "goyah": 0,
+      "detik_rata": 1.77,
+      "pilihan": {
+        "import ulang sheet": [
+          "impor_sheet",
+          "impor_sheet"
+        ],
+        "ada perubahan di sheet, tolong import la": [
+          "impor_sheet",
+          "impor_sheet"
+        ],
+        "susun jadwal": [
+          "susun_jadwal",
+          "susun_jadwal"
+        ],
+        "kenapa beban dosen tersebut bisa 8 ?": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "kenapa hanya 11 dosen ?": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "total dosen 13 kenapa 12 dosen saja yang": [
+          "jelaskan",
+          "jelaskan"
+        ],
+        "status ketersediaan": [
+          "status",
+          "status"
+        ],
+        "siapa yang belum menghubungkan akun": [
+          "status",
+          "status"
+        ],
+        "tulis jadwalnya ke sheet": [
+          "tulis_ke_sheet",
+          "tulis_ke_sheet"
+        ],
+        "setujui jadwalnya": [
+          "setujui_jadwal",
+          "setujui_jadwal"
+        ],
+        "blast jadwal ke dosen": [
+          "blast_jadwal",
+          "blast_jadwal"
+        ],
+        "batalkan jadwal yang sudah ada": [
+          "batalkan_jadwal",
+          "batalkan_jadwal"
+        ],
+        "dosen yang belum mengisi sudah saya isi ": [
+          "baca_ketersediaan_dari_sheet",
+          "baca_ketersediaan_dari_sheet"
+        ],
+        "saya sudah pindahkan sidang di tab jadwa": [
+          "baca_jadwal_dari_sheet",
+          "baca_jadwal_dari_sheet"
+        ],
+        "ingatkan dosen yang belum menjawab": [
+          "kirim_reminder",
+          "kirim_reminder"
+        ]
+      }
+    }
+  },
+  "biaya_usd": 0.061
+}

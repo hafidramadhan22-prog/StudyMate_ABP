@@ -1,0 +1,6 @@
+# Berkas yang dijalankan di Linux wajib LF, apa pun setelan git orang yang menulisnya.
+# Dengan CRLF, bash gagal dengan `$'': command not found` dan systemd menolak
+# unit-nya, dan tidak satu pun dari dua pesan itu menyebut akhir baris.
+*.sh        text eol=lf
+*.service   text eol=lf
+Dockerfile  text eol=lf
